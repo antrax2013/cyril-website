@@ -4,9 +4,9 @@ import { describe, expect, it } from 'vitest';
 import {
 	findDomMatchEvidence,
 	findDomMatchEvidenceInPages,
-	type RenderedPage,
-} from '../src/dom-match-evidence-finder';
-import type { DomMatchEvidence } from '../src/selector-analysis';
+	RenderedPage,
+} from '../../src/rendered-pages/dom-match-evidence-finder';
+import { DomMatchEvidence } from '../../src/analysis/selector-analysis';
 
 describe('findDomMatchEvidence', () => {
 	const htmlWithParagraphNestedInArticle = [

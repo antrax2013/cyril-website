@@ -1,17 +1,23 @@
-import { fileURLToPath } from 'node:url';
 import { describe, expect, it } from 'vitest';
-import type { RenderedPage } from '../src/dom-match-evidence-finder';
 import {
 	loadRenderedPage,
 	loadRenderedPagesFromDirectory,
-} from '../src/rendered-page-loader';
+} from '../../src/rendered-pages/rendered-page-loader';
+import { RenderedPage } from '../../src/rendered-pages/dom-match-evidence-finder';
+import { getWorkspaceDirectory } from '../config';
+import { join } from 'node:path';
 
 describe('loadRenderedPage', () => {
+	const workspaceDirectory: string = getWorkspaceDirectory();
+
+	const htmlDirectory: string = join(
+		workspaceDirectory,
+		'rendered-page-loader',
+	);
+
 	it('loads an HTML file as a rendered page', async () => {
 		// Given
-		const htmlFile: string = fileURLToPath(
-			new URL('./workspace/rendered-page-loader/article.html', import.meta.url),
-		);
+		const htmlFile: string = join(htmlDirectory, 'article.html');
 		const page: string = '/article';
 
 		// When
@@ -25,11 +31,6 @@ describe('loadRenderedPage', () => {
 	});
 
 	it('loads HTML files from a directory as rendered pages', async () => {
-		// Given
-		const htmlDirectory: string = fileURLToPath(
-			new URL('./workspace/rendered-page-loader/', import.meta.url),
-		);
-
 		// When
 		const renderedPages: RenderedPage[] =
 			await loadRenderedPagesFromDirectory(htmlDirectory);

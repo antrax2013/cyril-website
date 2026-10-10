@@ -2,7 +2,7 @@ import { readFile } from 'node:fs/promises';
 import { basename, join } from 'node:path';
 import fastGlob from 'fast-glob';
 import { JSDOM } from 'jsdom';
-import type { RenderedPage } from './dom-match-evidence-finder';
+import { RenderedPage } from './dom-match-evidence-finder';
 
 export async function loadRenderedPage(
 	htmlFile: string,

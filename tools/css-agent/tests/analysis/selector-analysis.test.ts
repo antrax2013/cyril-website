@@ -5,7 +5,7 @@ import {
 	SelectorAnalysis,
 	SelectorEvidence,
 	type SelectorCandidate,
-} from './../src/selector-analysis';
+} from '../../src/analysis/selector-analysis';
 
 describe('assessSelector', () => {
 	const anyScssFile: string = 'any-file.scss';

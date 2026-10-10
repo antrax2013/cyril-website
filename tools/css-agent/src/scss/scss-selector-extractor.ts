@@ -1,7 +1,8 @@
 import { parse } from 'postcss-scss';
 import type { AtRule, ChildNode, Root, Rule } from 'postcss';
-import type { SelectorCandidate } from './selector-analysis';
+
 import { extractDeclaredSelectorCandidates } from './scss-rule-selector-extractor';
+import { SelectorCandidate } from '../analysis/selector-analysis';
 
 function buildFullSelectorCandidates(
 	declaredCandidates: readonly SelectorCandidate[],
@@ -15,12 +16,10 @@ function buildFullSelectorCandidates(
 
 	return declaredCandidates.flatMap(
 		(candidate: SelectorCandidate): SelectorCandidate[] =>
-			parentSelectors.map(
-				(parentSelector: string): SelectorCandidate => ({
-					...candidate,
-					selector: `${parentSelector} ${candidate.selector}`,
-				}),
-			),
+			parentSelectors.map((parentSelector: string): SelectorCandidate => ({
+				...candidate,
+				selector: `${parentSelector} ${candidate.selector}`,
+			})),
 	);
 }
 

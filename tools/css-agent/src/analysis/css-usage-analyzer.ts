@@ -1,12 +1,12 @@
-import type { RenderedPage } from './dom-match-evidence-finder';
-import { loadRenderedPagesFromDirectory } from './rendered-page-loader';
 import { assessSelectorCandidateAgainstRenderedPages } from './rendered-pages-selector-analyzer';
-import { extractSelectorCandidatesFromScssDirectory } from './scss-directory-selector-extractor';
+import { extractSelectorCandidatesFromScssDirectory } from '../scss/scss-directory-selector-extractor';
 import {
 	findReviewableUnreferencedSelectors,
 	type SelectorAnalysis,
 	type SelectorCandidate,
 } from './selector-analysis';
+import { RenderedPage } from '../rendered-pages/dom-match-evidence-finder';
+import { loadRenderedPagesFromDirectory } from '../rendered-pages/rendered-page-loader';
 
 export async function analyzeCssUsage(
 	scssDirectory: string,

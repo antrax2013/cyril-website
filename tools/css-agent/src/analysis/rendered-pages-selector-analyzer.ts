@@ -1,7 +1,7 @@
 import {
 	findDomMatchEvidenceInPages,
-	type RenderedPage,
-} from './dom-match-evidence-finder';
+	RenderedPage,
+} from '../rendered-pages/dom-match-evidence-finder';
 import {
 	assessSelector,
 	DomMatchEvidence,

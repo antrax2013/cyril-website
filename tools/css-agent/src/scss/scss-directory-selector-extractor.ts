@@ -2,7 +2,7 @@ import { readFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { findScssFiles } from './scss-file-finder';
 import { extractSelectorCandidatesFromScss } from './scss-selector-extractor';
-import type { SelectorCandidate } from './selector-analysis';
+import { SelectorCandidate } from '../analysis/selector-analysis';
 
 async function extractSelectorCandidatesFromScssFile(
 	directory: string,

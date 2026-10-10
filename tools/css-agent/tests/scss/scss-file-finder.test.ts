@@ -1,13 +1,16 @@
 import { fileURLToPath } from 'node:url';
 import { describe, expect, it } from 'vitest';
-import { findScssFiles } from '../src/scss-file-finder';
-import { posix } from 'node:path';
-import { extractSelectorCandidatesFromScssDirectory } from '../src/scss-directory-selector-extractor';
-import { SelectorCandidate } from '../src/selector-analysis';
+
+import { join, posix } from 'node:path';
+import { findScssFiles } from '../../src/scss/scss-file-finder';
+import { SelectorCandidate } from '../../src/analysis/selector-analysis';
+import { extractSelectorCandidatesFromScssDirectory } from '../../src/scss/scss-directory-selector-extractor';
+import { getWorkspaceDirectory } from '../config';
 
 describe('findScssFiles', () => {
-	const workspaceDirectory: string = fileURLToPath(
-		new URL('./workspace/scss-file-finder/', import.meta.url),
+	const workspaceDirectory: string = join(
+		getWorkspaceDirectory(),
+		'scss-file-finder',
 	);
 
 	it('finds SCSS files recursively', async () => {

@@ -1,8 +1,8 @@
 import { describe, expect, it } from 'vitest';
 import { parse } from 'postcss-scss';
 import type { Root } from 'postcss';
-import type { SelectorCandidate } from '../src/selector-analysis';
-import { extractDeclaredSelectorCandidates } from '../src/scss-rule-selector-extractor';
+import { extractDeclaredSelectorCandidates } from '../../src/scss/scss-rule-selector-extractor';
+import { SelectorCandidate } from '../../src/analysis/selector-analysis';
 
 describe('extractDeclaredSelectorCandidates', () => {
 	const anyScssFile: string = 'any-file.scss';

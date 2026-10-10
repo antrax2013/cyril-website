@@ -1,12 +1,12 @@
 // @vitest-environment jsdom
 
 import { describe, expect, it } from 'vitest';
-import type { RenderedPage } from '../src/dom-match-evidence-finder';
-import { assessSelectorCandidateAgainstRenderedPages } from '../src/rendered-pages-selector-analyzer';
-import type {
+import {
 	SelectorAnalysis,
 	SelectorCandidate,
-} from '../src/selector-analysis';
+} from '../../src/analysis/selector-analysis';
+import { assessSelectorCandidateAgainstRenderedPages } from '../../src/analysis/rendered-pages-selector-analyzer';
+import { RenderedPage } from '../../src/rendered-pages/dom-match-evidence-finder';
 
 describe('assessSelectorCandidateAgainstRenderedPages', () => {
 	const htmlWithParagraphNestedInArticle = [

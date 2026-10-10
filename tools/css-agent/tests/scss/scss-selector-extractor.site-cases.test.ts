@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
-import { extractSelectorCandidatesFromScss } from './../src/scss-selector-extractor';
-import type { SelectorCandidate } from './../src/selector-analysis';
+import { SelectorCandidate } from '../../src/analysis/selector-analysis';
+import { extractSelectorCandidatesFromScss } from '../../src/scss/scss-selector-extractor';
 
 describe('extractSelectorCandidatesFromScss - site cases', () => {
 	const anyScssFile: string = 'any-file.scss';

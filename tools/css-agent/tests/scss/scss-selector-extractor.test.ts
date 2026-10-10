@@ -1,10 +1,9 @@
 import { describe, expect, it } from 'vitest';
-import { extractSelectorCandidatesFromScss } from './../src/scss-selector-extractor';
-import type { SelectorCandidate } from './../src/selector-analysis';
+import { extractSelectorCandidatesFromScss } from '../../src/scss/scss-selector-extractor';
+import { SelectorCandidate } from '../../src/analysis/selector-analysis';
 
 describe('extractSelectorCandidatesFromScss', () => {
 	const anyScssFile: string = 'any-file.scss';
-	const anyMixinName: string = 'any-mixin';
 
 	it('extracts a root selector from SCSS', () => {
 		// Given
