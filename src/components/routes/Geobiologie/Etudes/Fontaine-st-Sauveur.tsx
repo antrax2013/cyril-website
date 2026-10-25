@@ -53,7 +53,7 @@ const FontaineStSauveur = () => {
 		} as ICarousselItem,
 	];
 
-	const [cartePostale, _] = useState<ICarousselItem[]>(tableCartePostales);
+	const [cartePostale] = useState<ICarousselItem[]>(tableCartePostales);
 
 	const itemTemplate = (item: ICarousselItem) => {
 		return (
@@ -171,12 +171,12 @@ const FontaineStSauveur = () => {
 								laisse encore apparaître deux résurgences actives. L’eau
 								s’échappe par l’angle avant gauche de la bâtisse et s’écoule
 								vers le ru de Maurepas situé en contrebas. Sa température,
-								stable entre 11 et 12 °C, confirme une alimentation souterraine
+								stable entre 11 et 12°C, confirme une alimentation souterraine
 								constante.
 							</p>
 							<p>
 								La végétation environnante reflète parfaitement un milieu humide
-								et fertile : la menthe-pomme, les orties, sureaux et trèfles,
+								et fertile : la menthe-pomme, les orties, sureaux et trèfles,
 								accompagnés d’un florilège varié d’herbes hautes et graminées,
 								composent un cortège végétal cohérent avec la présence d’une
 								source active et d'eau abondante.
@@ -455,7 +455,7 @@ const FontaineStSauveur = () => {
 												<p>
 													<i>
 														Fondamentalement, qu’elle soit indigo ou argent, sa
-														fonction reste la même : permettre la reliance aux
+														fonction reste la même : permettre la reliance aux
 														êtres supérieurs, au divin, à la source.
 													</i>
 												</p>
@@ -484,7 +484,7 @@ const FontaineStSauveur = () => {
 										<section className='m-0'>
 											<p>
 												Le lieu est entouré d'une barrière subtile, une zone de
-												protection s’étend sur environ 100 m en amont et en aval
+												protection s’étend sur environ 100 m en amont et en aval
 												de la fontaine. Elle est structurée par une succession
 												artificielle de 9 lignes Hartmann, Curry et Peyré,
 												similaires à celles observées ailleurs dans la région.
@@ -525,7 +525,7 @@ const FontaineStSauveur = () => {
 											</p>
 											<p>
 												Deux lieux apparaissent comme des candidats plausibles
-												pour cette liaison : l’église Saint‑Sauveur de
+												pour cette liaison : l’église Saint‑Sauveur de
 												Maurepas‑Village et{' '}
 												<a href='/etudes-geobiologie/yvelines/fontaine-saint-martin-jouars-pontchartrain'>
 													la fontaine Saint‑Martin
@@ -596,10 +596,10 @@ const FontaineStSauveur = () => {
 											Le nœud de Hartmann négatif sous l'édicule
 											<br />
 											Sous l’édicule, nous sommes face à un nœud Hartmann
-											atypique. Une ligne Hartmann négative de niveau 2,
+											atypique. Une ligne Hartmann négative de niveau 2,
 											orientée nord‑sud, épouse la profondeur de l’édicule. Elle
 											coupe perpendiculairement une ligne Hartmann négative de
-											niveau 4, (
+											niveau 4, (
 											<span className='text-feu  text-shadow'>H-4</span>),
 											orientée est-ouest, qui épouse quant à elle la largeur de
 											l’édicule.
@@ -625,7 +625,7 @@ const FontaineStSauveur = () => {
 								>
 									<section>
 										<p>
-											Un nœud argent positif de niveau 1 se trouve directement (
+											Un nœud argent positif de niveau 1 se trouve directement (
 											<span className='text-argent  text-shadow'>L+1</span>)
 											sous la cheminée argent. Cette présence renforce
 											l’hypothèse d’une cheminée argent plutôt qu’indigo. Il a
@@ -644,7 +644,7 @@ const FontaineStSauveur = () => {
 											À l’arrière de l’édicule, là où se trouvent le cœur du
 											vortex et l’élémentaire d’air, se situe un nœud Curry
 											particulièrement intéressant. Le croisement est composé de
-											deux lignes Curry positives de niveau 2, (
+											deux lignes Curry positives de niveau 2, (
 											<span className='text-curry  text-shadow'>C+2</span>),
 											légèrement plus larges que ce que l’on observe
 											habituellement pour ce niveau, ce qui constitue déjà une
@@ -674,7 +674,7 @@ const FontaineStSauveur = () => {
 								>
 									<section>
 										<p>
-											Une ligne Peyré solaire de niveau 2 traverse l’édicule
+											Une ligne Peyré solaire de niveau 2 traverse l’édicule
 											selon un axe nord‑sud. Sa présence est importante, elle
 											contribue à réduire l'impact de la ligne Hartmann négative
 											qui passe au même endroit et avec laquelle elle partage le
@@ -755,7 +755,7 @@ const FontaineStSauveur = () => {
 										</p>
 										<p>
 											Dans la Bible, le 111 renvoie à la présence divine
-											elle‑même , le Père, le Fils et le Saint‑Esprit : la
+											elle‑même , le Père, le Fils et le Saint‑Esprit : la
 											sainte Trinité. Dès lors, il devient une invitation
 											intérieure, une convocation silencieuse destinée à
 											intensifier la dévotion et à tisser un lien plus intime
@@ -890,10 +890,10 @@ const FontaineStSauveur = () => {
 										<p>
 											Le 111 apparaît comme un signe d’alignement, un appel à
 											s’élever, un seuil entre visible et invisible. Autour de
-											lui gravitent des figures féminines sacrées : Holda, reine
-											de l’air, protectrice des âmes et ses vestales; Brigid,
-											déesse du feu devenue sainte ; les vestales romaines,
-											gardiennes de la flamme éternelle ; mais aussi l’ordre du
+											lui gravitent des figures féminines sacrées : Holda, reine
+											de l’air, protectrice des âmes et ses vestales; Brigid,
+											déesse du feu devenue sainte ; les vestales romaines,
+											gardiennes de la flamme éternelle ; mais aussi l’ordre du
 											Saint‑Sauveur, la présence christique, le ressenti marial.
 										</p>
 										<p>

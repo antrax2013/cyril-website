@@ -3,7 +3,11 @@ import {
 	AutoComplete,
 	AutoCompleteCompleteEvent,
 } from 'primereact/autocomplete';
-import { Paginator, PaginatorPageChangeEvent } from 'primereact/paginator';
+import {
+	Paginator,
+	PaginatorCurrentPageReportOptions,
+	PaginatorPageChangeEvent,
+} from 'primereact/paginator';
 import McCard from './McCard';
 import { CardListProps, iCard } from './ICard';
 import { Fieldset } from 'primereact/fieldset';
@@ -39,7 +43,7 @@ const CardList = ({ cards, disableFilters }: CardListProps) => {
 		{ value: 'Evénement', icon: 'pi pi-ticket' },
 	];
 
-	const selectedItemTemplate = (item: any) => {
+	const selectedItemTemplate = (item: iTag) => {
 		return (
 			<span className='filter-item' title={item.value}>
 				{item.value}
@@ -70,7 +74,7 @@ const CardList = ({ cards, disableFilters }: CardListProps) => {
 	const paginatorTemplate = {
 		layout:
 			'FirstPageLink PrevPageLink CurrentPageReport NextPageLink LastPageLink RowsPerPageDropdown',
-		CurrentPageReport: (options: any) => {
+		CurrentPageReport: (options: PaginatorCurrentPageReportOptions) => {
 			return (
 				<span
 					style={{

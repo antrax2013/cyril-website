@@ -49,7 +49,7 @@ const MessageAnimal = () => {
 								La <em>communication animale</em> est avant tout la rencontre de
 								deux âmes sur un plan subtil. Elle se fait dans un respect
 								mutuel, la sincérité et la bienveillance. Je suis le messager
-								entre votre animal et vous, son « propriétaire », son gardien.
+								entre votre animal et vous, son « propriétaire », son gardien.
 							</p>
 						</section>
 					</section>
@@ -58,7 +58,7 @@ const MessageAnimal = () => {
 					<section className='paragraphe-2'>
 						<section className='paragraphe-content'>
 							<p>
-								La séance se déroule en plusieurs phases : une phase
+								La séance se déroule en plusieurs phases : une phase
 								préparatoire, une phase d’écoute et de transmission, une phase
 								de restitution.
 							</p>
@@ -67,7 +67,7 @@ const MessageAnimal = () => {
 									L’animal est libre et peut ou non accepter l’échange.
 								</i>
 							</p>
-							<h3>La phase préparatoire : définir l’objectif de la séance</h3>
+							<h3>La phase préparatoire : définir l’objectif de la séance</h3>
 							<p>
 								Nous, gardien et messager, ensemble, définissons un objectif de
 								séance basé sur un ensemble de questions et messages à
@@ -99,7 +99,7 @@ const MessageAnimal = () => {
 
 					<section className='paragraphe-3'>
 						<section className='paragraphe-content'>
-							<h3>La phase d’écoute et de transmission : l’échange intuitif</h3>
+							<h3>La phase d’écoute et de transmission : l’échange intuitif</h3>
 							<p>
 								A distance, j’entre en contact, sur un plan subtil, avec votre
 								protégé. Le contact est progressif, doux et évolue en fonction
@@ -172,7 +172,7 @@ const MessageAnimal = () => {
 						<section className='paragraphe-content'>
 							<p>
 								En amont de la séance, j’ai besoin de divers informations et
-								supports :
+								supports :
 							</p>
 							<ul>
 								<li>
@@ -192,11 +192,11 @@ const MessageAnimal = () => {
 							</ul>
 							<p>
 								<i>
-									<u>NB :</u> Étant encore en phase d’apprentissage, j’aurai
+									<u>NB :</u> Étant encore en phase d’apprentissage, j’aurai
 									besoin que certaines questions soient des questions me
 									permettant de valider la bonne connexion avec vôtre animal. A
 									cet effet, j’ai besoin de quelques questions simples sur ses
-									habitudes dont vous connaissez la réponse : ce qu’il aime
+									habitudes dont vous connaissez la réponse : ce qu’il aime
 									manger, où il aime dormir, son activité préférée etc.
 								</i>
 							</p>
