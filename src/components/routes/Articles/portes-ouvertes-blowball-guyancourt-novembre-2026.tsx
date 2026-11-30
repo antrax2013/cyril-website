@@ -22,34 +22,15 @@ const PortesOuvertesBBNov2026 = () => {
 				La conférence a été bien accueillie. Les visiteurs ont semblé apprécier
 				la matinée, et chaque praticien a pu présenter son activité.
 			</p>
-			<h2>De Holda au feu sacré : un cheminement symbolique</h2>
 			<p>
-				Une question a porté sur un enchaînement d’images évoqué pendant la
-				conférence : Holda et les vestales, les vestales de Rome, le feu sacré
-				et deux figures portant le nom de Brigitte.
+				La conférence ne pouvait donner qu’un aperçu de l’exploration de la
+				fontaine Saint-Sauveur. Pour comprendre un lieu, je mets en relation les
+				observations de terrain, son histoire, les cartes, son environnement et
+				les perceptions géobiologiques. C’est cette démarche d’ensemble que vous
+				pouvez découvrir dans l’exploration complète de la fontaine, et que le
+				cycle « Explorateur de l’invisible » permet d’aborder pas à pas.
 			</p>
-			<p>
-				Dans ma lecture des écrits de Yann Lipnick, Holda, ou Dame Holle, est
-				associée à l’air et à des présences qu’il nomme les vestales. Le mot m’a
-				ensuite fait penser aux vestales de Rome, gardiennes du feu sacré. De
-				là, j’ai établi un rapprochement avec sainte Brigitte de Kildare,
-				associée à une tradition de feu sacré, puis avec une autre sainte
-				Brigitte : Brigitte de Suède, fondatrice de l’ordre du Saint-Sauveur.
-			</p>
-			<p>
-				Cette succession ne décrit pas une continuité historique entre ces
-				figures. C’est un cheminement par associations et correspondances, qui
-				m’a ramené au nom de la fontaine Saint-Sauveur. Pour moi, ces éléments
-				disjoints prennent ensemble une forte résonance émotionnelle, comme une
-				confirmation intime de ma lecture du lieu.
-			</p>
-			<p>
-				La question m’a toutefois montré que ce fil est difficile à suivre
-				lorsqu’il n’est pas explicité. Ce qui se relie spontanément dans mon
-				expérience peut sembler abrupt à l’auditoire. Il me reste donc à mieux
-				faire comprendre comment ces images se répondent et pourquoi elles ont
-				leur place dans cette exploration.
-			</p>
+
 			<h2>Des échanges autour des initiations en géobiologie</h2>
 			<p>
 				Les échanges se sont prolongés autour du cycle « Explorateur de
