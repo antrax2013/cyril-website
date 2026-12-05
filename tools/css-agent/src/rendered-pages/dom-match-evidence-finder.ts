@@ -1,4 +1,4 @@
-import type { DomMatchEvidence } from './analysis/selector-analysis';
+import type { DomMatchEvidence } from '../analysis/selector-analysis';
 
 export interface RenderedPage {
 	page: string;

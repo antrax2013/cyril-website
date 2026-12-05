@@ -1,6 +1,7 @@
 import { parseArgs } from 'node:util';
 import { findReviewableUnreferencedCssSelectors } from '../analysis/css-usage-analyzer';
 import type { SelectorAnalysis } from '../analysis/selector-analysis';
+import { join } from 'node:path';
 
 export interface CssAgentCliOutput {
 	reviewableUnreferencedSelectors: SelectorAnalysis[];
@@ -22,19 +23,33 @@ export async function executeCssAgentCli(
 			'html-directory': {
 				type: 'string',
 			},
+			'project-directory': {
+				type: 'string',
+			},
 		},
 		strict: true,
 	});
 
-	const scssDirectory: string | undefined = values['scss-directory'];
-	const htmlDirectory: string | undefined = values['html-directory'];
+	const projectDirectory: string | undefined = values['project-directory'];
+
+	const scssDirectory: string | undefined =
+		values['scss-directory'] ??
+		(projectDirectory === undefined
+			? undefined
+			: join(projectDirectory, 'src', 'scss'));
+
+	const htmlDirectory: string | undefined =
+		values['html-directory'] ??
+		(projectDirectory === undefined
+			? undefined
+			: join(projectDirectory, 'build'));
 
 	if (scssDirectory === undefined) {
-		throw new Error('Missing --scss-directory option');
+		throw new Error('Provide --scss-directory or --project-directory');
 	}
 
 	if (htmlDirectory === undefined) {
-		throw new Error('Missing --html-directory option');
+		throw new Error('Provide --html-directory or --project-directory');
 	}
 
 	const selectors: SelectorAnalysis[] =

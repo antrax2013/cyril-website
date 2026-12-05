@@ -1,7 +1,7 @@
 import type { Rule } from 'postcss';
 import selectorParser from 'postcss-selector-parser';
 import type { Root, Selector } from 'postcss-selector-parser';
-import type { SelectorCandidate } from './selector-analysis';
+import type { SelectorCandidate } from '../analysis/selector-analysis';
 
 export function extractDeclaredSelectorCandidates(
 	rule: Rule,

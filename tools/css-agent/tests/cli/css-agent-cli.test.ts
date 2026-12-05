@@ -53,4 +53,25 @@ describe('executeCssAgentCli', () => {
 			],
 		});
 	});
+
+	it('finds SCSS sources and rendered HTML from the project directory', async () => {
+		// Given
+		const projectDirectory: string = join(
+			getWorkspaceDirectory(),
+			'cli-project-directory',
+		);
+
+		// When
+		const jsonOutput: string = await executeCssAgentCli([
+			'--project-directory',
+			projectDirectory,
+		]);
+
+		// Then
+		expect(JSON.parse(jsonOutput)).toMatchObject({
+			reviewableUnreferencedSelectors: [
+				{ selector: '.unused', usage: 'unreferenced' },
+			],
+		});
+	});
 });
