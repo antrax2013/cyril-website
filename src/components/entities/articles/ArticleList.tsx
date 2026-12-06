@@ -7,6 +7,7 @@ import ComAnnimalThumbnail from '../../../assets/la-communication-animale/com-an
 import EntretienTambourThumbnail from '../../../assets/ressources/entretien-tambours/entretien-tambour-thumbnail.jpg';
 import PortesOuvertesBBNov2026Thumbnail from '../../../assets/articles/po-blowball-nov-2026/Portes ouvertes vers le bien-être.jpg';
 import PkoiInitierGeobioParExploXphumbnail from '../../../assets/articles/geobio-pratique-experience/Apprendre la géobiologie en forêt2.jpg';
+import OutilsRestentDansTirroirThumbnail from '../../../assets/articles/outils-tirroir/outils-geobiologie-tiroir-300px.jpg';
 
 import { iCard } from '../../fragments/CardList/ICard';
 import Cupule from '../../routes/Geobiologie/Cupule';
@@ -15,9 +16,29 @@ import MessageAnimal from '../../routes/Message-animal';
 import EntretienTambourChamanique from '../../routes/Ressources/entretien-tambour-chamanique';
 import PortesOuvertesBBNov2026 from '../../routes/Articles/portes-ouvertes-blowball-guyancourt-novembre-2026';
 import PkoiInitierGeobioParExploXp from '../../routes/Articles/pkoi-initier-geobio-par-explo-xp';
+import OutilsRestentDansTirroir from '../../routes/Articles/outils-restent-dans-tirroir';
 
 export const ArticleList: iCard[] = (
 	[
+		{
+			slug: 'pratiquer-apres-initiation-geobiologie',
+			h1: 'Quand les outils restent dans le tiroir après une initiation à la géobiologie.',
+			date: new Date('2026-12-05'),
+			tags: [
+				'Géobiologie',
+				'Cycle initiation',
+				'Exploration',
+				'Explorateur de l’invisible',
+				'Transmission',
+			],
+			thumbnail: {
+				path: OutilsRestentDansTirroirThumbnail,
+				className: 'img',
+				alt: 'Vos outils sont restés dans le tiroir après votre initiation à la géobiologie ? Refaire un exercice dans un lieu familier peut vous aider à vous y remettre.',
+			},
+			content: <OutilsRestentDansTirroir />,
+			type: 'Article',
+		},
 		{
 			slug: 'initiation-geobiologie-exploration-experience',
 			h1: 'Pourquoi s’initier à la géobiologie par l’exploration et l’expérience ?',
