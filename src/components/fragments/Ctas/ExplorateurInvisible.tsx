@@ -5,9 +5,9 @@ const CtaExplorateurInv = ({
 	ctaText,
 	title,
 }: CtaClassNameProps) => {
-	const textDefault: string = 'Découvrir le cycle';
+	const textDefault: string = '📖 Découvrir le cycle';
 	const titleDefault: string =
-		'En savoir plus sur l’initiation à la Géobiologie - Explorateur de l’invisible';
+		'En savoir plus sur l’initiation à la Géobiologie - « Explorateur de l’invisible »';
 	return (
 		<>
 			<Cta

@@ -282,6 +282,10 @@ aside.content {
 		flex: 1 1;
 		align-items: center;
 	}
+
+	.paragraphe:not(:last-child):not(:has(+ .separator)) {
+		padding-bottom: 1.5rem;
+	}
 }
 
 .article:not(.title) h1:not(.aside) {

@@ -1,7 +1,9 @@
-import CtaAgenda from '../../fragments/Ctas/Agenda';
-import CtaExplorations from '../../fragments/Ctas/Explorations';
-import CtaGeobiologie from '../../fragments/Ctas/Geobiologie';
-import SharePopup from '../../tools/SharePopup';
+import CtaAgenda from '../../../fragments/Ctas/Agenda';
+import CtaExplorations from '../../../fragments/Ctas/Explorations';
+import CtaGeobiologie from '../../../fragments/Ctas/Geobiologie';
+import ParagraphSeparator from '../../../tools/Paragraph-Separator';
+import SharePopup from '../../../tools/SharePopup';
+import ActivitesCards from '../../../fragments/ActivitesCards/ActivitesCards';
 
 const GeoBioExplorateurInvisible = () => {
 	return (
@@ -9,11 +11,13 @@ const GeoBioExplorateurInvisible = () => {
 			<div className='actualites'>
 				<div className='article'>
 					<div>
-						<h1>Initiation à la Géobiologie — Explorateur de l’invisible</h1>
+						<h1>
+							Initiation à la Géobiologie — « Explorateur de l’invisible »
+						</h1>
 						<section className='icon-panel'>
 							<SharePopup
 								url={window.location.href}
-								title='Initiation à la géobiologie — Explorateur de l’invisible'
+								title='Initiation à la géobiologie — « Explorateur de l’invisible »'
 							/>
 						</section>
 						<p>
@@ -67,6 +71,8 @@ const GeoBioExplorateurInvisible = () => {
 								<CtaExplorations className='cta-tertiary' />
 							</div>
 						</section>
+
+						<ParagraphSeparator />
 
 						<section id='programme'>
 							<h2>Programme des modules</h2>
@@ -161,7 +167,7 @@ const GeoBioExplorateurInvisible = () => {
 								</ul>
 							</aside>
 						</section>
-
+						<ParagraphSeparator />
 						<section>
 							<h2>Un accompagnement bienveillant</h2>
 							<p>
@@ -188,6 +194,10 @@ const GeoBioExplorateurInvisible = () => {
 							</div>
 						</aside>
 					</section>
+				</div>
+				<ParagraphSeparator />
+				<div className='activite-footer'>
+					<ActivitesCards />
 				</div>
 			</div>
 		</>

@@ -130,14 +130,14 @@ const FontaineStSauveur = () => {
 							<p>
 								La fontaine se trouve en contre-bas de Maurepas-Village près du
 								parking du bassin de la Courance.
-								<ul>
-									<li>coordonnées : 48.777148° N, 1.920811° E</li>
-									<li>
-										altitude : 111m{' '}
-										<i>(au niveau du talus à l'arrière de l'édicule).</i>
-									</li>
-								</ul>
 							</p>
+							<ul>
+								<li>coordonnées : 48.777148° N, 1.920811° E</li>
+								<li>
+									altitude : 111m{' '}
+									<i>(au niveau du talus à l'arrière de l'édicule).</i>
+								</li>
+							</ul>
 							<p>
 								L’édicule actuel de la fontaine Saint‑Sauveur, construit en
 								1911, présente une structure compacte (1.67m x 1.44m), orientée

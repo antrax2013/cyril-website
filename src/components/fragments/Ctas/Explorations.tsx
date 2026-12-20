@@ -1,7 +1,7 @@
 import Cta, { CtaClassNameProps } from './Cta';
 
 const CtaExplorations = ({ className, ctaText, title }: CtaClassNameProps) => {
-	const textDefault: string = 'Découvrir mes explorations';
+	const textDefault: string = '🧭 Découvrir mes explorations';
 	const titleDefault: string = 'Découvrir mes explorations de terrain';
 	return (
 		<>

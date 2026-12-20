@@ -1,0 +1,36 @@
+@use '../../rules/mixins';
+
+.activity-card {
+	padding: 0 1.5rem 1.5rem;
+	@include mixins.ombre-portee-basse-panneau;
+
+	display: grid;
+	grid-template-rows: subgrid;
+	grid-row: span 4;
+
+	border: 1px solid #e5e2e8;
+	border-radius: 14px;
+	box-shadow: 0 4px 14px rgb(44 62 80 / 5%);
+
+	text-align: left;
+	row-gap: 0rem;
+
+	.card-container {
+		h3,
+		p {
+			margin: 0;
+			text-align: left;
+		}
+	}
+
+	.activity-card-name {
+		color: var(--tertiary-color) !important;
+		text-transform: uppercase;
+	}
+
+	.activity-card-footer {
+		font-style: italic;
+		font-size: 0.9rem;
+		text-align: right;
+	}
+}

@@ -22,5 +22,10 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: ${{ matrix.node-version }}
+
       - run: npm ci --force
+
+      - name: Run tests
+        run: npm run test:run
+
       - run: npm run generate

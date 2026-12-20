@@ -21,9 +21,25 @@ const PlanDuSite = lazy(() => import('./components/routes/Site-Map'));
 // Page V2
 const QuiSuisJe = lazy(() => import('./components/routes/Qui-suis-je'));
 const Geobiologie = lazy(() => import('./components/routes/Geogiologie'));
-const GeoBioExplorateurInvisible = lazy(
-	() => import('./components/routes/Initiations/GeoBioExplorateurInvisible'),
+const MesActivites = lazy(
+	() => import('./components/routes/Geobiologie/MesActivites'),
 );
+const SortieSensorielle = lazy(
+	() => import('./components/routes/Geobiologie/Sorties/SortieSensorielle'),
+);
+const SortieExploration = lazy(
+	() => import('./components/routes/Geobiologie/Sorties/SortieExploration'),
+);
+
+const AteliersGeobiologiePerfectionnement = lazy(
+	() =>
+		import('./components/routes/Geobiologie/Ateliers/AtelierGeobiologiePerfectionnement'),
+);
+const GeoBioExplorateurInvisible = lazy(
+	() =>
+		import('./components/routes/Geobiologie/Initiations/GeoBioExplorateurInvisible'),
+);
+
 const Actualites = lazy(() => import('./components/routes/Actualites'));
 const MonApproche = lazy(() => import('./components/routes/MonApproche'));
 
@@ -59,47 +75,60 @@ const App = () => {
 				<div className='App-body'>
 					<main className='content'>
 						<Routes>
-							{/* Menu V1 */}
 							<Route path='/' element={<QuiSuisJe />} />
 							<Route path='/accueil' element={<QuiSuisJe />} />
 							<Route index element={<QuiSuisJe />} />
 
+							{/* Géobiologie */}
 							<Route path='geobiologie' element={<Geobiologie />} />
-
-							{/* Page V2 */}
-							<Route path='mon-approche' element={<MonApproche />} />
+							<Route path='mes-activites' element={<MesActivites />} />
+							<Route
+								path='ateliers/geobiologie/perfectionnement-yvelines'
+								element={<AteliersGeobiologiePerfectionnement />}
+							/>
+							<Route
+								path='/sorties-terrain/geobiologie/sensorielles-yvelines'
+								element={<SortieSensorielle />}
+							/>
+							<Route
+								path='/sorties-terrain/geobiologie/exploration-yvelines'
+								element={<SortieExploration />}
+							/>
 							<Route
 								path='initiations/geobiologie/explorateur-de-l-invisible'
 								element={<GeoBioExplorateurInvisible />}
 							/>
-							<Route path='agenda' element={<Actualites />} />
 
+							<Route path='mon-approche' element={<MonApproche />} />
+
+							{/* Explorations */}
 							<Route path='explorations' element={<Explorations />} />
 							<Route
 								path='etudes-geobiologie/:region/:slug'
 								element={<Exploration />}
 							/>
 
+							{/* Contact */}
 							<Route path='contact' element={<Contact />} />
 							<Route
 								path='/contact/sujet/:sujet'
 								element={<ContactWrapper />}
 							/>
-							<Route
-								path='/contact/sujet/:sujet'
-								element={<ContactWrapper />}
-							/>
 
+							{/* Articles */}
+							<Route path='mes-articles' element={<Articles />} />
+							<Route path='articles/:slug' element={<Article />} />
+
+							{/* Agenda */}
+							<Route path='agenda' element={<Actualites />} />
+
+							{/* Autres */}
 							<Route
 								path='politique-de-confidentialite'
 								element={<PolitiqueConfidentialite />}
 							/>
 							<Route path='erreur-404' element={<Error404 />} />
 							<Route path='plan-du-site' element={<PlanDuSite />} />
-
-							{/* Ressources */}
-							<Route path='mes-articles' element={<Articles />} />
-							<Route path='articles/:slug' element={<Article />} />
 
 							<Route path='*' element={<Navigate replace to='/erreur-404' />} />
 						</Routes>

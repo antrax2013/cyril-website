@@ -1,7 +1,7 @@
 {
 	"name": "cyril-cophignon-net",
 	"private": true,
-	"version": "1.4.2",
+	"version": "1.5.0",
 	"type": "module",
 	"scripts": {
 		"dev": "vite",
@@ -11,7 +11,9 @@
 		"preview": "vite preview",
 		"compile-sass": "sass --watch src/scss/:public/css --no-source-map -s compressed",
 		"postbuild": "react-spa-prerender && powershell -File .\\post-build.ps1 -m cyril.cophignon.net",
-		"purge": "purgecss -v --config config/purgecss.config.js"
+		"purge": "purgecss -v --config config/purgecss.config.js",
+		"test": "vitest",
+		"test:run": "vitest run"
 	},
 	"overrides": {
 		"node-fetch": "^2.6.7"
@@ -42,6 +44,7 @@
 		"stylelint": "^16.25.0",
 		"stylelint-prettier": "^5.0.3",
 		"typescript": "^5.8.3",
-		"vite": "^7.2.2"
+		"vite": "^7.2.2",
+		"vitest": "^5.1.0"
 	}
 }

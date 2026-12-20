@@ -11,12 +11,16 @@
 - **Description**: Explorateur des mondes subtils, Cyril Cophignon transmet ses connaissances en géobiologie, communication animale et chamanisme pour vous guider.
 - **Contact**: cyril@cophignon.net
 
-version: 1.2
+version: 1.3
 
 ## Key Pages
 - [Explorer les lieux, le vivant et les mondes subtils](https://cyril.cophignon.net)
 - [Géobiologie](https://cyril.cophignon.net/geobiologie)
+- [Géobiologie dans les Yvelines : stages d’initiation, ateliers et sorties](https://cyril.cophignon.net//mes-activites)
+- [Sorties sensorielles dans les Yvelines : découvrir un lieu autrement](https://cyril.cophignon.net/sorties-terrain/geobiologie/sensorielles-yvelines)
 - [Initiation à la Géobiologie — Explorateur de l’invisible](https://cyril.cophignon.net/initiations/geobiologie/explorateur-de-l-invisible)
+- [Ateliers de perfectionnement en géobiologie dans les Yvelines](https://cyril.cophignon.net/ateliers/geobiologie/perfectionnement-yvelines)
+- [Sorties d’exploration géobiologique dans les Yvelines](https://cyril.cophignon.net/sorties-terrain/geobiologie/exploration-yvelines)
 - [Mon approche](https://cyril.cophignon.net/initiations/mon-approche)
 - [Explorations géobiologiques et lecture des lieux](https://cyril.cophignon.net/explorations)
 - [Le lavoir de la source aux fées, étude géobiologique](https://cyril.cophignon.net/etudes-geobiologie/yvelines/le-lavoir-de-la-source-aux-fees)

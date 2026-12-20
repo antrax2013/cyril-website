@@ -1,7 +1,7 @@
 import Cta, { CtaClassNameProps } from './Cta';
 
 const CtaAgenda = ({ className, ctaText, title }: CtaClassNameProps) => {
-	const textDefault: string = 'Voir les prochaines dates';
+	const textDefault: string = '📅 Voir les prochaines dates';
 	return (
 		<>
 			<Cta
