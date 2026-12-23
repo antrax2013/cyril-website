@@ -1,3 +1,21 @@
+# Cyril Cophignon - Géobiologie d’exploration
+# Version 2.0
+# Mise à jour : 2026-12-23
+
+# Autorisation générale des moteurs de recherche
 User-agent: *
 Allow: /
+
+# Restriction de la collecte de données par les IA
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: CCBot
+User-agent: Bytespider
+User-agent: Applebot-Extended
+User-agent: meta-externalagent
+User-agent: Amazonbot
+User-agent: Google-Extended
+Disallow: /
+
+# Sitemap
 Sitemap: https://cyril.cophignon.net/sitemap.xml
