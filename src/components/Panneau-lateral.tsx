@@ -1,7 +1,6 @@
 import { Button } from 'primereact/button';
 import openInNewTab from './tools/OpenInNewTab';
 import CtaExplorateurInv from './fragments/Ctas/ExplorateurInvisible';
-import Cta from './fragments/Ctas/Cta';
 import CtaReserver from './fragments/Ctas/Reserver';
 
 const PanneauLateral = () => {
@@ -9,71 +8,10 @@ const PanneauLateral = () => {
 		<>
 			<div className='events'>
 				<h2>Prochains événements</h2>
-				{/* <div className='event' id='événements'>
-					<h3>Sorties en nature</h3>
-					<h4>Sortie Géobio. Fontaine St-Martin</h4>
-					<ul>
-						<li>Dim. 18/10 09h-12h30 - Jouars (78)</li>
-					</ul>
-					<div className='cta-container'>
-						<Cta
-							link={'/contact?sujet=sortie-géobiologie'}
-							title={
-								'Lien pour réserver une place pour l’exploration pédagogique de terrain en nature'
-							}
-							ctaLinkClassName='cta-primary'
-							ctaText={'Venez explorer avec moi'}
-						/>
-					</div>
-				</div> */}
-				<div className='event' id='événements'>
-					<h3>
-						Portes ouvertes - Cabinet Blowball
-						<br />
-						Dim. 22/11 de 09h30 à 13h
-					</h3>
-					{/* <ul>
-						<li>
-							<a
-								href='https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Fpermalink.php%3Fstory_fbid%3Dpfbid09V9H9QgejdRqpwbsrhiqetJiikoiXv3uAUcB1os9sq5mzoa7yQbWWec2cLMdzC8Gl%26id%3D61570202349589'
-								target='_blank'
-								title='Cliquez ici pour en savoir plus sur les portes ouvertes.'
-							> */}
-
-					<ul>
-						<li>
-							conf. Géobio de <i>10h45 à 11h45</i>
-						</li>
-					</ul>
-					<div className='cta-container'>
-						<Cta
-							link={
-								'https://www.billetweb.fr/porte-ouverte-cabinet-blowball-22-novembre-2026'
-							}
-							title={'Inscription gratuite mais obligatoire'}
-							ctaText={'📝 M’inscrire'}
-							ctaLinkClassName='cta-secondary'
-							target='_blank'
-						/>
-					</div>
-				</div>
-
-				<div className='event' id='événements'>
+					<div className='event' id='événements'>
 					<h3>
 						Initiation <em>Géobiologie</em> - Explorateur de l'invisible
 					</h3>
-					<h4>Module 1 - La découverte</h4>
-					<ul>
-						<li>
-							Dim. <b>13/12</b> de 09h à 12h30 - Guyancourt
-						</li>
-					</ul>
-					<h4>Module 2 - Les premières recherches </h4>
-					<ul>
-						<li>
-							Dim. <b>13/12</b> de 14h à 17h30 - Guyancourt
-						</li>
-					</ul>
 					<h4>Module 3 - Les failles et les veines d’eau</h4>
 					<ul>
 						<li>
@@ -91,105 +29,20 @@ const PanneauLateral = () => {
 						{'  '}
 						<CtaExplorateurInv className={'cta-secondary'} />
 					</div>
-				</div>
 
-				{/* <h4>Portes ouvertes</h4>
+					<h3>
+						Atelier de perfectionnement en <em>Géobiologie</em>
+					</h3>
+					<h4>Les cheminées cosmo-telluriques</h4>
 					<ul>
 						<li>
-							<i>Dim. 14/06</i> - Espace Vibration & Libellule à Plaisir - 78
-						</li>
-					</ul> * /}
-					<h4>Changer la monnaie pour changer notre rapport au monde</h4>
-					<ul>
-						<li>
-							<i>
-								Dim. 14/06 à 14h30 - Espace Vibration & Libellule à Plaisir - 78
-							</i>
-						</li>
-					</ul>
-					<h4>Introduction à la Géobiologie</h4>
-					<ul>
-						<li>
-							<i>
-								Dim. 14/06 à 15h30 - Espace Vibration & Libellule à Plaisir - 78
-							</i>
+							Dim. <b>07/02</b> de 09h à 12h00 - Guyancourt
 						</li>
 					</ul>
 					<div className='cta-container'>
-						<a
-							href='/actualites#conférences'
-							className='cta cta-secondary'
-							title='En savoir plus sur les sorties en nature'
-						>
-							En savoir plus
-						</a>
-					</div> */}
-
-				{/* <h4>Salon</h4>
-					<ul>
-						<li>
-							<a
-								href='https://lafabriquedesevenements.fr/les-sens-en-eveil-salon-bien-etre/'
-								title='Cliquez sur ce lien pour plus d’informations sur le salon les Sens En Eveil à Guyancourt'
-								target='_blank'
-							>
-								12/04 - les Sens En Eveil – 4ème édition Montigny (78)
-							</a>
-							{/* Pas de salon planifé à ce jour. * /}
-						</li>
-					</ul>
-				</div> */}
-
-				{/* <h3>Conférences</h3>
-					<h4>Conférence monnaie libre</h4>
-					<ul>
-						<li>Dim. 30/08 14h30-15h30 - Pontchartrain (78)</li>
-					</ul>
-					<div className='cta-container'>
-						<a
-							href='https://is.gd/june78'
-							className='cta cta-primary'
-							title='Lien pour réserver un ou plusieurs modules pour l’initiation à la Géobiologie - Explorateur de l’invisible'
-							target='_blank'
-							rel='noopener noreferrer'
-						>
-							Réserver
-						</a>{' '}
-						<a
-							href='https://forum.monnaie-libre.fr/t/78-jouars-pontchartrain-gmarche-dimanche-30-aout-2026/34008'
-							className='cta cta-secondary'
-							title='En savoir plus sur le Ğmarché de Jouars-Pontchartrain - Dimanche 30 août 2026'
-							target='_blank'
-							rel='noopener noreferrer'
-						>
-							En savoir plus
-						</a>
-					</div> 
-					<h4>Sortie Géobio. Fontaine St-Martin</h4>
-					<ul>
-						<li>Dim. 18/10 09h-12h30 - Jouars (78)</li>
-					</ul>
-					<div className='cta-container'>
-						<a
-							href='https://is.gd/june78'
-							className='cta cta-primary'
-							title='Lien pour réserver un ou plusieurs modules pour l’initiation à la Géobiologie - Explorateur de l’invisible'
-							target='_blank'
-							rel='noopener noreferrer'
-						>
-							Réserver
-						</a>{' '}
+						<CtaReserver />
 					</div>
-						<a
-							href='https://forum.monnaie-libre.fr/t/78-jouars-pontchartrain-gmarche-dimanche-30-aout-2026/34008'
-							className='cta cta-secondary'
-							title='En savoir plus sur le Ğmarché de Jouars-Pontchartrain - Dimanche 30 août 2026'
-							target='_blank'
-							rel='noopener noreferrer'
-						>
-							En savoir plus
-						</a>
-					</div> */}
+				</div>
 			</div>
 			<div id='events'>
 				<p className='social-networks'>
