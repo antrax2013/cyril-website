@@ -1,0 +1,27 @@
+{
+	"@context": "https://schema.org",
+	"@type": "Person",
+	"@id": "https://cyril.cophignon.net/#cyril",
+	"name": "Cyril Cophignon",
+	"givenName": "Cyril",
+	"familyName": "Cophignon",
+	"jobTitle": [
+		"Géobiologue",
+		"Animateur de stages d’initiation à la géobiologie",
+		"Conférencier"
+	],
+	"description": "Basé à Saint-Quentin-en-Yvelines, Cyril Cophignon se consacre à la transmission de la géobiologie d’exploration. Il accompagne les personnes débutantes ou déjà initiées dans le développement de leur sensibilité, de leur capacité d’observation et de leur autonomie dans la pratique. Il propose des stages d’initiation, des ateliers de perfectionnement, des sorties d’exploration et des conférences.",
+	"url": "https://cyril.cophignon.net/mon-approche",
+	"knowsAbout": [
+		"Géobiologie",
+		"Géobiologie d’exploration",
+		"Lecture des lieux",
+		"Radiesthésie",
+		"Transmission de la géobiologie"
+	],
+	"sameAs": [
+		"https://www.facebook.com/people/Cyril-Cophignon-Guide-des-mondes-subtils/61570202349589/",
+		"https://www.instagram.com/cyrilcophignon",
+		"https://share.google/DYXmgktrHL9yhjGJu"
+	]
+}

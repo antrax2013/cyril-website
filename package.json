@@ -10,7 +10,7 @@
 		"lint": "eslint . --ext ts,tsx --report-unused-disable-directives --max-warnings 0",
 		"preview": "vite preview",
 		"compile-sass": "sass --watch src/scss/:public/css --no-source-map -s compressed",
-		"postbuild": "react-spa-prerender && powershell -File .\\post-build.ps1 -m cyril.cophignon.net",
+		"postbuild": "react-spa-prerender && pwsh -File ./post-build.ps1 -m cyril.cophignon.net",
 		"purge": "purgecss -v --config config/purgecss.config.js",
 		"test": "vitest",
 		"test:run": "vitest run"
