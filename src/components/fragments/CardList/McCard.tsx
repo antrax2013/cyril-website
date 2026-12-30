@@ -34,7 +34,7 @@ const McCard = ({ slug, date, tags, thumbnail, type, h1 }: iCardInfo) => {
 			<Card
 				footer={footer}
 				header={header}
-				className='card-main-container md:w-25rem'
+				className='card-main-container'
 				key={`card-${key}`}
 			>
 				<div className='card-first-container'>

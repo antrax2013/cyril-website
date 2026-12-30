@@ -48,18 +48,7 @@
 			"description": "Explorateur des mondes subtils, partons ensemble à la découverte des mondes subtils. Je mets mes connaissances à votre service pour une exploration pleine de surprises.",
 			"url": "/"
 		},
-		{
-			"name": "Mon approche",
-			"short_name": "Mon approche",
-			"description": "Découvrez mon approche : observer, expérimenter et comprendre les interactions entre les lieux, le vivant et les mondes subtils.",
-			"url": "/mon-approche"
-		},
-		{
-			"name": "Agenda",
-			"short_name": "Agenda",
-			"description": "Les différentes actualités, nouvelles, informations que je souhaite partager avec vous.",
-			"url": "/agenda"
-		},
+
 		{
 			"name": "Géobiologie",
 			"short_name": "Géobiologie",
@@ -67,16 +56,75 @@
 			"url": "/geobiologie"
 		},
 		{
-			"name": "Explorations géobiologiques dans les Yvelines | Cyril Cophignon",
-			"short_name": "Explorations",
-			"description": "Découvrez mes explorations géobiologiques, principalement dans les Yvelines : patrimoine, histoire, nature et lecture sensible des territoires.",
-			"url": "/explorations"
+			"name": "Mes activités",
+			"short_name": "Activités",
+			"description": "Découvrez mes activités dans les Yvelines : stages d’initiation à la géobiologie, ateliers de perfectionnement, sorties sensorielles et d’exploration.",
+			"url": "/mes-activites"
+		},
+		{
+			"name": "Sorties sensorielles",
+			"short_name": "Sorties sensorielles",
+			"description": "Explorez les lieux naturels des Yvelines à travers vos sens. Une balade en petit groupe pour observer, écouter et partager vos ressentis, sans prérequis.",
+			"url": "/sorties-terrain/geobiologie/sensorielles-yvelines"
 		},
 		{
 			"name": "Initiation à la géobiologie | Explorateur de l’invisible",
 			"short_name": "Cycle Explorateur de l’invisible",
 			"description": "Apprendre la géobiologie en 4 modules mêlant théorie et pratique pour détecter les phénomènes, comprendre leurs interactions et gagner en autonomie.",
 			"url": "/initiations/geobiologie/explorateur-de-l-invisible"
+		},
+		{
+			"name": "Ateliers de perfectionnement en géobiologie",
+			"short_name": "Ateliers perfectionnement",
+			"description": "Approfondissez votre pratique de la géobiologie dans les Yvelines : ateliers thématiques pour personnes déjà initiées, échanges et exercices pratiques.",
+			"url": "/ateliers/geobiologie/perfectionnement-yvelines"
+		},
+		{
+			"name": "Sorties d’exploration géobiologique",
+			"short_name": "Sorties d’exploration",
+			"description": "Découvrez mes activités dans les Yvelines : stages d’initiation à la géobiologie, ateliers de perfectionnement, sorties sensorielles et d’exploration.",
+			"url": "/sorties-terrain/geobiologie/exploration-yvelines"
+		},
+
+		{
+			"name": "Mon approche",
+			"short_name": "Mon approche",
+			"description": "Découvrez mon approche : observer, expérimenter et comprendre les interactions entre les lieux, le vivant et les mondes subtils.",
+			"url": "/mon-approche"
+		},
+
+		{
+			"name": "Explorations géobiologiques dans les Yvelines | Cyril Cophignon",
+			"short_name": "Explorations",
+			"description": "Découvrez mes explorations géobiologiques, principalement dans les Yvelines : patrimoine, histoire, nature et lecture sensible des territoires.",
+			"url": "/explorations"
+		},
+
+		{
+			"name": "Lavoir de la Source aux Fées à Saint‑Forget",
+			"short_name": "La source aux Fées",
+			"description": "Découvrez le lavoir de la Source aux Fées à Saint‑Forget : son histoire, les légendes qui l’entourent et mon exploration géobiologique de ce lieu en forêt.",
+			"url": "/etudes-geobiologie/yvelines/le-lavoir-de-la-source-aux-fees"
+		},
+
+		{
+			"name": "Fontaine Saint‑Sauveur de Maurepas",
+			"short_name": "Fontaine Saint‑Sauveur",
+			"description": "Découvrez l’étude géobiologique de la fontaine Saint-Sauveur à Maurepas, entre histoire du lieu, réseaux subtils et phénomènes ressentis.",
+			"url": "/etudes-geobiologie/yvelines/fontaine-saint-sauveur-maurepas"
+		},
+		{
+			"name": "Fontaine Saint‑Martin de Jouars-Pontchartrain",
+			"short_name": "Fontaine Saint‑Martin",
+			"description": "Explorez la fontaine Saint-Martin à Jouars-Pontchartrain : recherches historiques, environnement du lieu et observations géobiologiques.",
+			"url": "/etudes-geobiologie/yvelines/fontaine-saint-martin-jouars-pontchartrain"
+		},
+
+		{
+			"name": "Mes articles",
+			"short_name": "Articles",
+			"description": "Découvrez mes articles sur la géobiologie, l’exploration des lieux, les perceptions subtiles et les pratiques qui nourrissent mon approche du vivant.",
+			"url": "/mes-articles"
 		},
 		{
 			"name": "La communication animale",
@@ -102,24 +150,7 @@
 			"description": "Article sur les cupules, le pendant féminin du ménhir.",
 			"url": "/articles/les-cupules"
 		},
-		{
-			"name": "La fontaine Saint‑Sauveur de Maurepas, étude géobiologique",
-			"short_name": "La fontaine Saint‑Sauveur",
-			"description": "Étude géobiologique ontaine Saint‑Sauveur de Maurepas (78).",
-			"url": "/etudes-geobiologie/yvelines/fontaine-saint-sauveur-maurepas"
-		},
-		{
-			"name": "Le lavoir de la source aux fées, étude géobiologique",
-			"short_name": "Le lavoir de la source aux fées",
-			"description": "Étude géobiologique du lavoir de la source aux fées de St Forget (78).",
-			"url": "/etudes-geobiologie/yvelines/le-lavoir-de-la-source-aux-fees"
-		},
-		{
-			"name": "La fontaine Saint‑Martin de Jouars-Pontchartrain, étude géobiologique",
-			"short_name": "La fontaine Saint‑Martin",
-			"description": "Explorez la fontaine Saint-Martin à Jouars-Pontchartrain : recherches historiques, environnement du lieu et observations géobiologiques.",
-			"url": "/etudes-geobiologie/yvelines/fontaine-saint-martin-jouars-pontchartrain"
-		},
+
 		{
 			"name": "Lire un lieu : d’une découverte à l’autre - Cyril Cophignon",
 			"short_name": "Lire un lieu",
@@ -127,10 +158,29 @@
 			"url": "/articles/lire-un-lieu"
 		},
 		{
-			"short_name": "Portes ouvertes Blowball",
 			"name": "Portes ouvertes Blowball à Guyancourt - 22 novembre 2026",
+			"short_name": "Portes ouvertes Blowball",
 			"description": "Le 22 novembre 2026, découvrez le cabinet Blowball à Guyancourt : conférences, rencontres et exploration de la fontaine Saint-Sauveur.",
 			"url": "/articles/portes-ouvertes-blowball-guyancourt-novembre-2026"
+		},
+		{
+			"name": "Initiation à la géobiologie : apprendre par l’expérience",
+			"short_name": "Apprendre par l’expérience",
+			"description": "Découvrir la géobiologie sur le terrain : observer, expérimenter et confronter ses observations pour mieux comprendre les lieux et progresser vers l’autonomie.",
+			"url": "/articles/initiation-geobiologie-exploration-experience"
+		},
+		{
+			"name": "Comment pratiquer la géobiologie seul après une initiation ?",
+			"short_name": "Pratiquer seul",
+			"description": "Vos outils sont restés dans le tiroir après votre initiation à la géobiologie ? Refaire un exercice dans un lieu familier peut vous aider à vous y remettre.",
+			"url": "/articles/pratiquer-apres-initiation-geobiologie"
+		},
+
+		{
+			"name": "Agenda",
+			"short_name": "Agenda",
+			"description": "Les différentes actualités, nouvelles, informations que je souhaite partager avec vous.",
+			"url": "/agenda"
 		},
 		{
 			"name": "Contact",

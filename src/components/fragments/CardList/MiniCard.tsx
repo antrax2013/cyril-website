@@ -29,7 +29,7 @@ const MiniCard = ({ slug, date, thumbnail, type, h1: title }: iCardInfo) => {
 			<Card
 				footer={footer}
 				header={header}
-				className='card-main-container md:w-33rem'
+				className='card-main-container'
 				key={`card-${key}`}
 			>
 				<div className='card-first-container'>

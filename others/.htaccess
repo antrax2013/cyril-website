@@ -1,6 +1,6 @@
 Header always set Strict-Transport-Security "max-age=31536000; includeSubDomains; preload" env=HTTPS
 
-Options -Indexes
+Options -Indexes -MultiViews
 
 <IfModule mod_rewrite.c>
 
@@ -28,13 +28,13 @@ Options -Indexes
   # mais cette URL doit être gérée par React
   # RewriteRule ^articles/?$ /index.html [L]
 
-  # return our SPA code, but ignore static files
+  # Serve pre-rendered HTML pages
   RewriteCond %{REQUEST_FILENAME} !-f
   RewriteCond %{REQUEST_FILENAME} !-d
-  RewriteCond %{REQUEST_FILENAME} !-l
-  RewriteCond %{REQUEST_URI} !\.[a-zA-Z0-9]+$
-  RewriteRule . /index.html [L]
-  ErrorDocument 404 /erreur-404
+  RewriteCond %{REQUEST_FILENAME}.html -f
+  RewriteRule ^(.+)$ $1.html [END]
+
+  ErrorDocument 404 /erreur-404.html
 
 </IfModule>
 

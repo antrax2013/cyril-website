@@ -1,21 +1,26 @@
 @use '../../rules/mixins';
 
-.McCard,
-.MiniCard {
-	margin: 0.8rem;
-	display: inline-block;
+.McCard {
+	display: grid;
+	grid-template-rows: subgrid;
+	grid-row: span 6;
+	height: auto;
+	text-align: center;
 
 	.card-main-container {
-		background-color: unset;
-		border: none;
-		padding: 0.5em;
-		display: flex;
-		flex-direction: column;
-		height: 100%;
+		display: grid;
+		grid-template-rows: subgrid;
+		grid-row: 1 / -1;
 		@include mixins.ombre-portee-basse-panneau;
 
 		.p-card-header {
-			h2,
+			grid-row: 1;
+
+			h2 {
+				padding: 0 0.5em;
+				margin-bottom: 0px;
+				text-align: left;
+			}
 			h3 {
 				color: var(--secondary-color-text);
 				text-align: justify;
@@ -25,87 +30,119 @@
 		}
 
 		.p-card-body {
-			padding-top: 0px;
+			display: grid;
+			grid-template-rows: subgrid;
+			grid-row: 2 / -1;
+			padding-block: 0;
 
-			.card-first-container {
-				.card-img-container {
-					text-align: center;
-					display: flex;
-					justify-content: center;
-					flex-wrap: nowrap;
-					align-items: center;
+			.p-card-content {
+				display: grid;
+				grid-template-rows: subgrid;
+				grid-row: 1 / span 4;
+				padding-block: 0;
+
+				.card-first-container {
+					display: grid;
+					grid-template-rows: subgrid;
+					grid-row: 1 / span 2;
+
+					.card-img-container {
+						grid-row: 1;
+						.card-thumbnail {
+							display: block;
+							height: 150px;
+							margin-inline: auto;
+							border-radius: 25px;
+						}
+					}
+
+					p {
+						grid-row: 2;
+						margin: 0;
+					}
+				}
+
+				p {
+					grid-row: 3;
+					margin: 0;
+					text-align: left;
 				}
 			}
 
 			.card-tags {
-				display: flex;
-				flex-wrap: wrap;
+				grid-row: 4;
+				text-align: left;
+
 				.card-tag {
 					margin-right: 0.5em;
 					margin-bottom: 0.5em !important;
-					display: block;
+					display: inline-block;
+					text-align: left;
 				}
 			}
 
 			.p-card-footer {
-				padding-top: 0px;
+				grid-row: 5;
 				text-align: right;
+				padding-block: 0;
+				margin-bottom: 0.5rem;
 			}
 		}
 	}
-}
-
-.McCard {
-	height: 512px !important;
-	// .p-card-body {
-	// 	.card-first-container {
-	// 		.card-img-container {
-	// 			.card-thumbnail {
-	// 				height: 167px !important;
-	// 			}
-	// 		}
-	// 	}
-	// }
 }
 
 .MiniCard {
-	height: 210px !important;
+	display: grid;
 
 	.card-main-container {
+		display: grid;
+		grid-template-rows: subgrid;
+		grid-row: span 2;
 		justify-content: space-between;
-	}
+		padding: 0.5rem;
+		@include mixins.ombre-portee-basse-panneau;
 
-	.p-card-header {
-		h3 {
-			font-size: 0.9rem;
-			margin-top: 0px;
-		}
-	}
-
-	.p-card-body {
-		font-size: 0.8rem;
-		.p-card-content {
-			padding: 0px !important;
-		}
-		.card-first-container {
-			padding-bottom: 0px !important;
-			display: flex;
-
-			.card-img-container {
-				flex-grow: 1;
-			}
-			.description {
-				padding-left: 0.5rem;
-				flex-grow: 2;
+		.p-card-header {
+			grid-row: 1;
+			h3 {
+				font-size: 0.9rem;
+				margin-top: 0px;
+				margin-bottom: 0rem;
 			}
 		}
 
-		.card-first-container {
-			.card-img-container {
-				.card-thumbnail {
-					height: 100px !important;
+		.p-card-body {
+			grid-row: 2;
+			font-size: 0.8rem;
+
+			.p-card-content {
+				padding: 0px !important;
+
+				.card-first-container {
+					padding-bottom: 0px !important;
+					display: flex;
+					align-items: center;
+
+					.card-img-container {
+						flex-grow: 1;
+
+						.card-thumbnail {
+							height: 100px !important;
+						}
+					}
+					.description {
+						padding-left: 0.5rem;
+						flex-grow: 2;
+					}
 				}
 			}
+		}
+
+		.p-card-footer {
+			grid-row: 3;
+			text-align: right;
+			padding-block: 0;
+			font-style: italic;
 		}
 	}
 }

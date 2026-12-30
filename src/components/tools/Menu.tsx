@@ -1,6 +1,7 @@
 import { Menubar } from 'primereact/menubar';
 import croixAndine from '../../assets/croix-andine-turquoise-50x50.png';
 import { MenuItem, MenuItemOptions } from 'primereact/menuitem';
+import { isMenuItemActive } from '../../modules/helpers';
 
 const Menu = ({ ...props }) => {
 	const itemTemplate = (item: MenuItem, options: MenuItemOptions) => {
@@ -70,31 +71,8 @@ const Menu = ({ ...props }) => {
 		pathName = pathName.toLowerCase();
 		const windowPathName = window.location.pathname;
 
-		let result = className;
-		if (
-			windowPathName.includes(pathName) &&
-			!windowPathName.startsWith(
-				'/initiations/geobiologie/explorateur-de-l-invisible',
-			)
-		) {
-			result = selectedClassName;
-		} else {
-			switch (pathName) {
-				case '_geobiologie':
-					if (windowPathName.includes('/geobiologie'))
-						result = selectedClassName;
-					break;
-				case '/initiations/geobiologie/explorateur-de-l-invisible':
-					if (
-						windowPathName.startsWith(
-							'/initiations/geobiologie/explorateur-de-l-invisible',
-						)
-					)
-						result = selectedClassName;
-					break;
-			}
-		}
-
+		const check = isMenuItemActive(pathName, windowPathName);
+		let result = check ? selectedClassName : className;
 		return result;
 	};
 
@@ -114,16 +92,14 @@ const Menu = ({ ...props }) => {
 					},
 				},
 				{
-					label: 'Explorateur l’Invisible',
+					label: 'Mes activités',
 					template: (item: MenuItem, options: MenuItemOptions) => {
 						return itemTemplate(item, options);
 					},
-					url: '/initiations/geobiologie/explorateur-de-l-invisible',
-					className: getClassName(
-						'/initiations/geobiologie/explorateur-de-l-invisible',
-					),
+					url: '/mes-activites',
+					className: getClassName('/mes-activites'),
 					command: () => {
-						onClick('explorateur-de-l-invisible');
+						onClick('mes-activites');
 					},
 				},
 			],

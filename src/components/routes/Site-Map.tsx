@@ -22,15 +22,31 @@ const SiteMap = () => {
 								<a href='/geobiologie'>Découvrir la géobiologie</a>
 							</li>
 							<li>
-								<a href='/explorations'>
-									Explorations géobiologiques et lecture des lieux
-								</a>
+								<a href='/mes-activites'>Mes activités</a>
 							</li>
-							<li>
-								<a href='/initiations/geobiologie/explorateur-de-l-invisible'>
-									Explorateur de l’Invisible
-								</a>
-							</li>
+							<ul>
+								<li>
+									<a href='/sorties-terrain/geobiologie/sensorielles-yvelines'>
+										Sorties terrain en géobiologie : « Sensorielles »
+									</a>
+								</li>
+								<li>
+									<a href='/initiations/geobiologie/explorateur-de-l-invisible'>
+										Cycle d'initiation à la géobiologie : « Explorateur de
+										l’Invisible »
+									</a>
+								</li>
+								<li>
+									<a href='/ateliers/geobiologie/perfectionnement-yvelines'>
+										Ateliers de perfectionnement en géobiologie
+									</a>
+								</li>
+								<li>
+									<a href='/sorties-terrain/geobiologie/exploration-yvelines'>
+										Sorties d’exploration géobiologique
+									</a>
+								</li>
+							</ul>
 						</ul>
 					</li>
 
@@ -42,7 +58,9 @@ const SiteMap = () => {
 
 					<li>
 						<h2>
-							<a href='/explorations'>Explorations</a>
+							<a href='/explorations'>
+								Explorations géobiologiques et lecture des lieux
+							</a>
 						</h2>
 						<ul>
 							{explorations.map((article: iCardInfo, i: number) => (

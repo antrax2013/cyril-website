@@ -211,7 +211,7 @@ const Actualites = () => {
 						<div className='cta-container'>
 							<CtaReserver
 								ctaText={'📝 Apprenez la géobio. avec moi'}
-								title='Lien pour réserver un ou plusieurs modules du cycle Explorateur de l’invisible'
+								title='Lien pour réserver un ou plusieurs modules du cycle « Explorateur de l’invisible »'
 							/>{' '}
 							<CtaExplorateurInv
 								ctaText={'Voir le contenu du cycle'}
@@ -403,14 +403,14 @@ const Actualites = () => {
 						<a
 							href='/contact?sujet=initiation-géobiologie'
 							className='cta cta-primary'
-							title='Lien pour réserver un ou plusieurs modules pour l’initiation à la Géobiologie - Explorateur de l’invisible'
+							title='Lien pour réserver un ou plusieurs modules pour l’initiation à la Géobiologie - « Explorateur de l’invisible »'
 						>
 							Réserver
 						</a>{' '}
 						<a
 							href='/geobiologie#invisible'
 							className='cta cta-secondary'
-							title='En savoir plus sur l’initiation à la Géobiologie - Explorateur de l’invisible'
+							title='En savoir plus sur l’initiation à la Géobiologie - « Explorateur de l’invisible »'
 						>
 							En savoir plus
 						</a>
@@ -421,7 +421,7 @@ const Actualites = () => {
 						<h5>Dimanche 18 Octobre 2026 à Jouars-Pontchartrain — Dès 09h00</h5>
 								<a
 									href='/geobiologie#invisible'
-									title="En savoir plus sur le cycle d'initiation à la géobiologie Explorateur de l'Invisible"
+									title="En savoir plus sur le cycle d'initiation à la géobiologie « Explorateur de l’invisible »"
 									target='_blank'
 								>
 									« Explorateur de l’Invisible »
@@ -502,7 +502,7 @@ const Actualites = () => {
 						<a
 							href='https://is.gd/june78'
 							className='cta cta-primary'
-							title='Lien pour réserver un ou plusieurs modules pour l’initiation à la Géobiologie - Explorateur de l’invisible'
+							title='Lien pour réserver un ou plusieurs modules pour l’initiation à la Géobiologie - « Explorateur de l’invisible »'
 							target='_blank'
 							rel='noopener noreferrer'
 						>
