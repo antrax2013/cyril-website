@@ -1,0 +1,85 @@
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "@id": "https://cyril.cophignon.net/articles/geobiologie-saint-quentin-en-yvelines-2027#article",
+  "url": "https://cyril.cophignon.net/articles/geobiologie-saint-quentin-en-yvelines-2027",
+  "headline": "2027 : de nouvelles façons d’explorer l’invisible",
+  "description": "Découvrez les activités de géobiologie à Saint-Quentin-en-Yvelines en 2027 : initiations, ateliers de perfectionnement, sorties sensorielles et explorations.",
+  "inLanguage": "fr-FR",
+  "datePublished": "2027-01-02",
+  "dateModified": "2027-01-02",
+  "author": {
+    "@type": "Person",
+    "name": "Cyril Cophignon",
+    "url": "https://cyril.cophignon.net/"
+  },
+  "publisher": {
+    "@type": "Person",
+    "name": "Cyril Cophignon",
+    "url": "https://cyril.cophignon.net/"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://cyril.cophignon.net/articles/geobiologie-saint-quentin-en-yvelines-2027"
+  },
+  "articleSection": "Géobiologie",
+  "about": [
+    {
+      "@type": "Thing",
+      "name": "Géobiologie d’exploration"
+    },
+    {
+      "@type": "Thing",
+      "name": "Initiation à la géobiologie"
+    },
+    {
+      "@type": "Thing",
+      "name": "Ateliers de perfectionnement en géobiologie"
+    },
+    {
+      "@type": "Thing",
+      "name": "Sorties sensorielles"
+    },
+    {
+      "@type": "Thing",
+      "name": "Explorations géobiologiques"
+    }
+  ],
+  "spatialCoverage": {
+    "@type": "Place",
+    "name": "Saint-Quentin-en-Yvelines",
+    "containedInPlace": {
+      "@type": "AdministrativeArea",
+      "name": "Yvelines"
+    }
+  },
+  "mentions": [
+    {
+      "@type": "Place",
+      "name": "Guyancourt"
+    },
+    {
+      "@type": "Place",
+      "name": "Fontaine Saint-Sauveur",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Maurepas",
+        "addressCountry": "FR"
+      }
+    },
+    {
+      "@type": "Place",
+      "name": "Fontaine Saint-Martin",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Jouars-Pontchartrain",
+        "addressCountry": "FR"
+      }
+    }
+  ],
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "Cyril Cophignon",
+    "url": "https://cyril.cophignon.net/"
+  }
+}
