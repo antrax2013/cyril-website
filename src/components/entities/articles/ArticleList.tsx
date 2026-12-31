@@ -29,8 +29,8 @@ export const ArticleList: iCard[] = (
         "Géobiologie",
         "Cycle initiation",
         "Exploration",
-        "Explorateur de l’invisible",
-        "Transmission",
+        "Perfectionnement",
+        "Ressenti",
       ],
       thumbnail: {
         path: Geobio2027Thumbnail,
@@ -38,7 +38,7 @@ export const ArticleList: iCard[] = (
         alt: "2027 : de nouvelles façons d’explorer l’invisible en géobiologie à Saint-Quentin-en-Yvelines, sur fond de paysage naturel au lever du soleil.",
       },
       content: <GeobioSQY2027 />,
-      type: "Article",
+      type: "Infos",
     },
 
     {
